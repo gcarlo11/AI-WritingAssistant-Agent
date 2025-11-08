@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Generated Content</h1>
+            <p>Here's the response from the AI assistant:</p>
+        </header>
+
+        <div class="results">
+            {{ result | safe }}
+        </div>
+
+        <a href="/" class="back-link">← Back to Form</a>
+    </div>
+</body>
+</html>

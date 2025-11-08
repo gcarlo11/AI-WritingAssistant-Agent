@@ -1,0 +1,11 @@
+langchain
+langchain-groq
+langchain-community
+langchainhub
+python-dotenv
+flask
+markdown-it-py
+google-api-python-client
+google-search-results
+ipywidgets
+crewai_tools

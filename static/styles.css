@@ -1,0 +1,214 @@
+/* static/style.css */
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Roboto:wght@400;700&display=swap');
+
+body {
+    font-family: 'Lora', serif;
+    background-color: #eef2f5; /* Lighter, academic blue-gray */
+    color: #333a45;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 50px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 800px;
+    border-top: 5px solid #4a90e2; /* Accent color */
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 25px;
+}
+
+header h1 {
+    font-family: 'Roboto', sans-serif;
+    font-size: 2.2em;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 0;
+}
+
+header p {
+    font-size: 1.1em;
+    color: #6c757d;
+    margin-top: 8px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    color: #495057;
+}
+
+input, select, textarea { /* Added textarea */
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 1em;
+    font-family: 'Lora', serif;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Specific height for textarea */
+textarea {
+    min-height: 100px;
+    resize: vertical; /* Allow vertical resizing */
+}
+
+
+input:focus, select:focus, textarea:focus { /* Added textarea */
+    border-color: #4a90e2;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+    outline: none;
+}
+
+button {
+    background-color: #4a90e2;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1.2em;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px; /* Add some space above the button */
+}
+
+button:hover {
+    background-color: #357ABD;
+    transform: translateY(-2px);
+}
+
+.results {
+    background-color: #f8f9fa;
+    padding: 30px;
+    border: 1px solid #e9ecef;
+    border-radius: 5px;
+    margin-top: 30px;
+    font-family: 'Lora', serif; /* Ensure results use Lora */
+    color: #343a40;
+    line-height: 1.7; /* Improve readability */
+}
+
+/* Markdown rendering styles */
+.results h1, .results h2, .results h3 {
+    font-family: 'Roboto', sans-serif;
+    color: #2c3e50;
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    border-bottom: 1px solid #dee2e6;
+    padding-bottom: 0.3em;
+}
+.results h1 { font-size: 1.8em; }
+.results h2 { font-size: 1.5em; }
+.results h3 { font-size: 1.3em; }
+
+.results p {
+    margin-bottom: 1em;
+}
+
+.results ul, .results ol {
+    margin-bottom: 1em;
+    padding-left: 2em;
+}
+
+.results li {
+    margin-bottom: 0.5em;
+}
+
+.results strong {
+    font-weight: 600; /* Lora bold */
+}
+
+.results em {
+    font-style: italic;
+}
+
+.results blockquote {
+    border-left: 4px solid #4a90e2;
+    padding-left: 1em;
+    margin-left: 0;
+    color: #6c757d;
+}
+
+.results code {
+     font-family: monospace;
+     background-color: #e9ecef;
+     padding: 0.2em 0.4em;
+     border-radius: 3px;
+     font-size: 0.9em;
+}
+
+.results pre {
+    background-color: #e9ecef;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto; /* Allow horizontal scroll for long code lines */
+    white-space: pre; /* Preserve whitespace exactly */
+    word-wrap: normal; /* Prevent breaking words in code blocks */
+    font-family: monospace;
+    font-size: 0.9em;
+}
+
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 30px;
+    color: #4a90e2;
+    text-decoration: none;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 700;
+}
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Loading Indicator Styles */
+.loading {
+    display: none; /* Hidden by default */
+    text-align: center;
+    padding: 40px;
+}
+
+.spinner {
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid #4a90e2;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.loading p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.2em;
+    color: #495057;
+}

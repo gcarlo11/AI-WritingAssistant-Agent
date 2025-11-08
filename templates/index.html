@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Creative Writing Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Creative Writing Assistant</h1>
+            <p>Get help with your writing project</p>
+        </header>
+
+        <form id="agentForm" action="/run_agent" method="post">
+
+            <div id="writingFields">
+                 <div class="form-group">
+                    <label for="genre">Book/Story Genre</label>
+                    <input type="text" id="genre" name="genre" placeholder="e.g., Fantasy, Sci-Fi, Mystery" required>
+                </div>
+                 <div class="form-group">
+                    <label for="style">Desired Writing Style (Optional)</label>
+                    <input type="text" id="style" name="style" placeholder="e.g., Formal, Casual, Humorous, Poetic">
+                </div>
+                 <div class="form-group">
+                    <label for="prompt_writing">Your Request</label>
+                    <textarea id="prompt_writing" name="prompt" rows="5" placeholder="e.g., Brainstorm 3 plot twists for my character. Help me describe a futuristic city. Check this paragraph for flow and grammar..." required></textarea>
+                </div>
+            </div>
+
+            <button type="submit" id="submitButton">Generate Content</button>
+        </form>
+
+        <div id="loadingIndicator" class="loading">
+            <div class="spinner"></div>
+            <p>Processing your request... This may take a moment.</p>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript to show the loading indicator on form submission
+        document.getElementById('agentForm').addEventListener('submit', function() {
+            document.getElementById('agentForm').style.display = 'none';
+            document.getElementById('loadingIndicator').style.display = 'block';
+        });
+    </script>
+</body>
+</html>
